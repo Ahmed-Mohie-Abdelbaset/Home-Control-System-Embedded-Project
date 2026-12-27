@@ -5,6 +5,10 @@ Ain Shams University, Faculty of Engineering - Team 9
 
 A smart-home prototype built around the **TM4C123GH6PM LaunchPad**. The board controls a 220 V lamp and a power plug through relays, monitors room temperature (LM35) and a magnetic door switch, and communicates with an Android phone over Bluetooth (HC-05). The firmware also includes the bonus features: light sensing (LDR), a 0.96" OLED status screen, HC-05 connection-status LEDs, and an alarm buzzer.
 
+## Demo
+
+[Watch Demo Video](https://drive.google.com/file/d/1biFyr61ZqYsuLGTxBqQcrY-CKHOOJbdR/view?usp=drive_link)
+
 ## Features
 
 ### Core
@@ -152,10 +156,6 @@ LDR RAW:2662
 - `BT:CONNECTED` follows the HC-05 `STATE` pin (`PA5`) after it stays HIGH steadily, which ignores the blinking state while unconnected. The white LED is on when connected; the red LED is on otherwise.
 - `LIGHT` reads `DARK` below 30 % and returns to `BRIGHT` above 40 % (hysteresis). `LDR RAW` is the 12-bit ADC value for calibration. If brightness moves in the wrong direction when light shines on the sensor, set `LDR_INVERT` to `1` in `Tiva code/HomeAppliancesControl/HAL/ldr.h`.
 - While `ALARM` is on, the buzzer beeps at 500 ms on / 500 ms off.
-
-## Demo
-
-Demo video:
 
 ## Report
 
