@@ -1,0 +1,16 @@
+C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\BrowseInfo\\\ Application\display.pbi: \
+  C:\Users\ahmed\Downloads\Project_fixed\Project\HomeAppliancesControl\Application\display.c \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\stdint.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\ycheck.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\yvals.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\DLib_Defaults.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\DLib_Config_Normal.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\DLib_Product.h \
+  C:\Users\ahmed\Downloads\Project_fixed\Project\HomeAppliancesControl\Application/display.h \
+  C:\Users\ahmed\Downloads\Project_fixed\Project\HomeAppliancesControl\HAL\oled.h \
+  C:\Users\ahmed\Downloads\Project_fixed\Project\HomeAppliancesControl\Drivers\systick.h \
+  C:\Users\ahmed\Downloads\Project_fixed\Project\HomeAppliancesControl\Application/app.h \
+  C:\Users\ahmed\Downloads\Project_fixed\Project\HomeAppliancesControl\HAL\relay.h \
+  C:\Users\ahmed\Downloads\Project_fixed\Project\HomeAppliancesControl\Drivers\dio.h \
+  C:\Users\ahmed\Downloads\Project_fixed\Project\HomeAppliancesControl\HAL\door.h \
+  C:\Users\ahmed\Downloads\Project_fixed\Project\HomeAppliancesControl\HAL\ldr.h

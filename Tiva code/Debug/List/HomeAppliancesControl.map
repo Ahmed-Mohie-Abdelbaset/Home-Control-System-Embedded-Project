@@ -1,0 +1,445 @@
+###############################################################################
+#
+# IAR ELF Linker V9.10.1.308/W64 for ARM                  27/Dec/2026  15:45:17
+# Copyright 2007-2021 IAR Systems AB.
+#
+#    Output file  =
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Exe\HomeAppliancesControl.out
+#    Map file     =
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\List\HomeAppliancesControl.map
+#    Command line =
+#        -f
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Exe\HomeAppliancesControl.out.rsp
+#        (C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\Drivers\adc.o
+#        "C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\
+#        Application\app.o"
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\HAL\bluetooth.o
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\HAL\buzzer.o
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\Drivers\dio.o
+#        "C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\
+#        Application\display.o"
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\HAL\door.o
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\Drivers\i2c1.o
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\HAL\ldr.o
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\HAL\lm35.o
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\main.o
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\HAL\oled.o
+#        "C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\
+#        Application\protocol.o"
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\HAL\relay.o
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\Startup\startup_ewarm.o
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\HAL\status_led.o
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\Drivers\systick.o
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\Drivers\uart1.o
+#        --no_out_extension -o
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Exe\HomeAppliancesControl.out
+#        --redirect _Printf=_PrintfFullNoMb --redirect _Scanf=_ScanfFullNoMb
+#        --map
+#        C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\List\HomeAppliancesControl.map
+#        --config "C:\Program Files\IAR Systems\Embedded Workbench
+#        9.0\arm\config\linker\TexasInstruments\TM4C123GH6.icf" --semihosting
+#        --entry __iar_program_start --vfe --text_out locale)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because no calls to memory allocation
+functions were found in the application outside of system library
+functions, and there are calls to deallocation functions in the
+application.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x0 { ro section .intvec };
+"P1":  place in [from 0x0 to 0x3'ffff] { ro };
+define block CSTACK with size = 4K, alignment = 8 { };
+define block HEAP with size = 8K, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2000'7fff] {
+          rw, block CSTACK, block HEAP };
+do not initialize { rw section .noinit };
+
+  Section          Kind         Address    Size  Object
+  -------          ----         -------    ----  ------
+"A0":                                     0x1f4
+  .intvec          const            0x0   0x1f4  startup_ewarm.o [5]
+                                - 0x1f4   0x1f4
+
+"P1":                                    0x1bec
+  .text            ro code        0x1f4   0x3c2  dio.o [3]
+  .text            ro code        0x5b8   0x30c  display.o [2]
+  .text            ro code        0x8c4    0x74  systick.o [3]
+  .text            ro code        0x938   0x26c  oled.o [4]
+  .text            ro code        0xba4   0x2b8  app.o [2]
+  .text            ro code        0xe5c    0x90  relay.o [4]
+  .text            ro code        0xeec    0xe4  door.o [4]
+  .text            ro code        0xfd0    0x88  ldr.o [4]
+  .text            ro code       0x1058   0x208  i2c1.o [3]
+  .text            ro code       0x1260    0xcc  bluetooth.o [4]
+  .text            ro code       0x132c   0x164  protocol.o [2]
+  .text            ro code       0x1490   0x1c0  adc.o [3]
+  .text            ro code       0x1650   0x194  uart1.o [3]
+  .rodata          const         0x17e4   0x128  oled.o [4]
+  .text            ro code       0x190c    0xec  status_led.o [4]
+  .text            ro code       0x19f8    0xd0  buzzer.o [4]
+  .text            ro code       0x1ac8    0xaa  main.o [1]
+  .text            ro code       0x1b72    0x34  lm35.o [4]
+  .text            ro code       0x1ba6    0x38  zero_init3.o [8]
+  .text            ro code       0x1be0    0x28  data_init.o [8]
+  .text            ro code       0x1c08    0x22  fpinit_M.o [7]
+  .iar.init_table  const         0x1c2c    0x10  - Linker created -
+  .text            ro code       0x1c3c    0x1e  cmain.o [8]
+  .text            ro code       0x1c5a     0x4  low_level_init.o [6]
+  .text            ro code       0x1c5e     0x4  exit.o [6]
+  .text            ro code       0x1c64     0xa  cexit.o [8]
+  .text            ro code       0x1c70    0x14  exit.o [9]
+  .rodata          const         0x1c84    0x1c  oled.o [4]
+  .text            ro code       0x1ca0    0x1c  cstartup_M.o [8]
+  .rodata          const         0x1cbc    0x10  display.o [2]
+  .rodata          const         0x1ccc    0x10  display.o [2]
+  .text            ro code       0x1cdc     0xe  startup_ewarm.o [5]
+  .rodata          const         0x1cec     0xc  app.o [2]
+  .rodata          const         0x1cf8     0xc  app.o [2]
+  .rodata          const         0x1d04     0xc  display.o [2]
+  .rodata          const         0x1d10     0xc  display.o [2]
+  .rodata          const         0x1d1c     0x8  app.o [2]
+  .rodata          const         0x1d24     0x8  app.o [2]
+  .rodata          const         0x1d2c     0x8  app.o [2]
+  .rodata          const         0x1d34     0x8  app.o [2]
+  .rodata          const         0x1d3c     0x8  app.o [2]
+  .rodata          const         0x1d44     0x8  app.o [2]
+  .rodata          const         0x1d4c     0x8  app.o [2]
+  .rodata          const         0x1d54     0x8  app.o [2]
+  .rodata          const         0x1d5c     0x8  app.o [2]
+  .rodata          const         0x1d64     0x8  display.o [2]
+  .rodata          const         0x1d6c     0x8  display.o [2]
+  .rodata          const         0x1d74     0x8  display.o [2]
+  .rodata          const         0x1d7c     0x8  display.o [2]
+  .rodata          const         0x1d84     0x8  display.o [2]
+  .rodata          const         0x1d8c     0x8  display.o [2]
+  .rodata          const         0x1d94     0x8  display.o [2]
+  .rodata          const         0x1d9c     0x8  display.o [2]
+  .rodata          const         0x1da4     0x8  display.o [2]
+  .rodata          const         0x1dac     0x8  display.o [2]
+  .rodata          const         0x1db4     0x8  display.o [2]
+  .rodata          const         0x1dbc     0x8  protocol.o [2]
+  .rodata          const         0x1dc4     0x8  protocol.o [2]
+  .rodata          const         0x1dcc     0x8  protocol.o [2]
+  .rodata          const         0x1dd4     0x8  protocol.o [2]
+  .rodata          const         0x1ddc     0x4  protocol.o [2]
+  .rodata          const         0x1de0     0x0  zero_init3.o [8]
+                               - 0x1de0  0x1bec
+
+"P2", part 1 of 2:                        0x924
+  .bss             zero     0x2000'0000   0x400  oled.o [4]
+  .bss             zero     0x2000'0400   0x400  oled.o [4]
+  .bss             zero     0x2000'0800    0x84  oled.o [4]
+  .bss             zero     0x2000'0884    0x40  uart1.o [3]
+  .bss             zero     0x2000'08c4    0x18  bluetooth.o [4]
+  .bss             zero     0x2000'08dc    0x18  display.o [2]
+  .bss             zero     0x2000'08f4     0x4  buzzer.o [4]
+  .bss             zero     0x2000'08f8     0x4  display.o [2]
+  .bss             zero     0x2000'08fc     0x4  display.o [2]
+  .bss             zero     0x2000'0900     0x4  door.o [4]
+  .bss             zero     0x2000'0904     0x4  status_led.o [4]
+  .bss             zero     0x2000'0908     0x4  systick.o [3]
+  .bss             zero     0x2000'090c     0x2  app.o [2]
+  .bss             zero     0x2000'090e     0x2  app.o [2]
+  .bss             zero     0x2000'0910     0x2  relay.o [4]
+  .bss             zero     0x2000'0912     0x1  app.o [2]
+  .bss             zero     0x2000'0913     0x1  app.o [2]
+  .bss             zero     0x2000'0914     0x1  bluetooth.o [4]
+  .bss             zero     0x2000'0915     0x1  bluetooth.o [4]
+  .bss             zero     0x2000'0916     0x1  buzzer.o [4]
+  .bss             zero     0x2000'0917     0x1  buzzer.o [4]
+  .bss             zero     0x2000'0918     0x1  display.o [2]
+  .bss             zero     0x2000'0919     0x1  door.o [4]
+  .bss             zero     0x2000'091a     0x1  door.o [4]
+  .bss             zero     0x2000'091b     0x1  ldr.o [4]
+  .bss             zero     0x2000'091c     0x1  oled.o [4]
+  .bss             zero     0x2000'091d     0x1  oled.o [4]
+  .bss             zero     0x2000'091e     0x1  status_led.o [4]
+  .bss             zero     0x2000'091f     0x1  status_led.o [4]
+  .bss             zero     0x2000'0920     0x1  systick.o [3]
+  .bss             zero     0x2000'0921     0x1  uart1.o [3]
+  .bss             zero     0x2000'0922     0x1  uart1.o [3]
+                          - 0x2000'0923   0x923
+
+"P2", part 2 of 2:                        0x200
+  .noinit          uninit   0x2000'0924   0x200  startup_ewarm.o [5]
+                          - 0x2000'0b24   0x200
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+       0x1de0     0x3'ffff  0x3'e220
+  0x2000'0b24  0x2000'7fff    0x74dc
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x923:
+          0x2000'0000  0x923
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module            ro code  ro data  rw data
+    ------            -------  -------  -------
+command line/config:
+    -------------------------------------------
+    Total:
+
+C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj: [1]
+    main.o                170
+    -------------------------------------------
+    Total:                170
+
+C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\ Application: [2]
+    app.o                 696       96        6
+    display.o             780      144       33
+    protocol.o            356       36
+    -------------------------------------------
+    Total:              1'832      276       39
+
+C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\Drivers: [3]
+    adc.o                 448
+    dio.o                 962
+    i2c1.o                520
+    systick.o             116                 5
+    uart1.o               404                66
+    -------------------------------------------
+    Total:              2'450                71
+
+C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\HAL: [4]
+    bluetooth.o           204                26
+    buzzer.o              208                 6
+    door.o                228                 6
+    ldr.o                 136                 1
+    lm35.o                 52
+    oled.o                620      324    2'182
+    relay.o               144                 2
+    status_led.o          236                 6
+    -------------------------------------------
+    Total:              1'828      324    2'229
+
+C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\Startup: [5]
+    startup_ewarm.o        14      500      512
+    -------------------------------------------
+    Total:                 14      500      512
+
+dl7M_tln.a: [6]
+    exit.o                  4
+    low_level_init.o        4
+    -------------------------------------------
+    Total:                  8
+
+m7M_tls.a: [7]
+    fpinit_M.o             34
+    -------------------------------------------
+    Total:                 34
+
+rt7M_tl.a: [8]
+    cexit.o                10
+    cmain.o                30
+    cstartup_M.o           28
+    data_init.o            40
+    zero_init3.o           56
+    -------------------------------------------
+    Total:                164
+
+shb_l.a: [9]
+    exit.o                 20
+    -------------------------------------------
+    Total:                 20
+
+    Gaps                    8        4
+    Linker created                  16
+-----------------------------------------------
+    Grand Total:        6'528    1'120    2'851
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address   Size  Type      Object
+-----                       -------   ----  ----      ------
+.iar.init_table$$Base        0x1c2c          --   Gb  - Linker created -
+.iar.init_table$$Limit       0x1c3c          --   Gb  - Linker created -
+?main                        0x1c3d         Code  Gb  cmain.o [8]
+ADC_Init                     0x1491   0x98  Code  Gb  adc.o [3]
+ADC_InitPE2                  0x155b   0x8c  Code  Gb  adc.o [3]
+ADC_Read                     0x1529   0x20  Code  Gb  adc.o [3]
+ADC_ReadPE2                  0x15e7   0x20  Code  Gb  adc.o [3]
+ADC_ToMillivolts             0x1549   0x12  Code  Gb  adc.o [3]
+App_FormatTenths              0xca5   0x56  Code  Gb  app.o [2]
+App_GetAlarm                  0xe09    0x6  Code  Gb  app.o [2]
+App_GetLimit                  0xe0f    0x8  Code  Gb  app.o [2]
+App_GetTemperature            0xe17    0x8  Code  Gb  app.o [2]
+App_HandleLine                0xcfb   0xd2  Code  Gb  app.o [2]
+App_Init                      0xc8d   0x18  Code  Gb  app.o [2]
+App_OnDoorChange              0xdcd   0x1c  Code  Gb  app.o [2]
+App_OnTemperature             0xde9   0x20  Code  Gb  app.o [2]
+AppendInt                     0x5cf   0x6a  Code  Lc  display.o [2]
+AppendText                    0x5b9   0x16  Code  Lc  display.o [2]
+BT_Init                      0x1261   0x14  Code  Gb  bluetooth.o [4]
+BT_ReadLine                  0x1287   0x9a  Code  Gb  bluetooth.o [4]
+BT_SendLine                  0x1275   0x12  Code  Gb  bluetooth.o [4]
+Buzzer_Init                  0x19f9   0x24  Code  Gb  buzzer.o [4]
+Buzzer_Update                0x1a1d   0x9e  Code  Gb  buzzer.o [4]
+CopyText                      0xba5   0x16  Code  Lc  app.o [2]
+DIO_Init                      0x375   0xb0  Code  Gb  dio.o [3]
+DIO_ReadPin                   0x52d   0x1a  Code  Gb  dio.o [3]
+DIO_SetPDR                    0x57f   0x38  Code  Gb  dio.o [3]
+DIO_SetPUR                    0x547   0x38  Code  Gb  dio.o [3]
+DIO_WritePin                  0x4f5   0x38  Code  Gb  dio.o [3]
+Display_Update                0x639  0x228  Code  Gb  display.o [2]
+Door_GetState                 0xf9d   0x12  Code  Gb  door.o [4]
+Door_Init                     0xeed   0x5a  Code  Gb  door.o [4]
+Door_Update                   0xf5f   0x3e  Code  Gb  door.o [4]
+FaultISR                     0x1ce7    0x2  Code  Lc  startup_ewarm.o [5]
+GPIOPortA_Handler             0xf47   0x18  Code  Gb  door.o [4]
+GetAfsel                      0x285   0x30  Code  Lc  dio.o [3]
+GetCr                         0x345   0x30  Code  Lc  dio.o [3]
+GetData                       0x1f5   0x30  Code  Lc  dio.o [3]
+GetDen                        0x255   0x30  Code  Lc  dio.o [3]
+GetDir                        0x225   0x30  Code  Lc  dio.o [3]
+GetLock                       0x315   0x30  Code  Lc  dio.o [3]
+GetPdr                        0x2e5   0x30  Code  Lc  dio.o [3]
+GetPin                        0xe5d   0x10  Code  Lc  relay.o [4]
+GetPur                        0x2b5   0x30  Code  Lc  dio.o [3]
+I2C1_Init                    0x106d   0xa0  Code  Gb  i2c1.o [3]
+I2C1_Write                   0x1143   0xde  Code  Gb  i2c1.o [3]
+IntDefaultHandler            0x1ce9    0x2  Code  Lc  startup_ewarm.o [5]
+IntToText                     0xbdb   0x70  Code  Lc  app.o [2]
+LDR_BrightnessPercent         0xffd   0x26  Code  Gb  ldr.o [4]
+LDR_Init                      0xfd1    0x8  Code  Gb  ldr.o [4]
+LDR_IsDark                   0x1023   0x32  Code  Gb  ldr.o [4]
+LDR_ReadRaw                   0xfd9   0x24  Code  Gb  ldr.o [4]
+LM35_Init                    0x1b73    0xa  Code  Gb  lm35.o [4]
+LM35_ReadTenths              0x1b7d   0x2a  Code  Gb  lm35.o [4]
+Millis                        0x907    0x6  Code  Gb  systick.o [3]
+NmiSR                        0x1ce5    0x2  Code  Lc  startup_ewarm.o [5]
+OLED_Clear                    0x9f3   0x1c  Code  Gb  oled.o [4]
+OLED_DrawString               0xa0f   0xb0  Code  Gb  oled.o [4]
+OLED_Flush                    0xabf   0xc8  Code  Gb  oled.o [4]
+OLED_Init                     0x9b5   0x38  Code  Gb  oled.o [4]
+OLED_IsReady                  0x9ed    0x6  Code  Gb  oled.o [4]
+ParseBit                     0x134b   0x22  Code  Lc  protocol.o [2]
+ParseWholeNumber             0x136d   0x64  Code  Lc  protocol.o [2]
+Protocol_Parse               0x13d1   0xaa  Code  Gb  protocol.o [2]
+Recover                      0x1059   0x14  Code  Lc  i2c1.o [3]
+Region$$Table$$Base          0x1c2c          --   Gb  - Linker created -
+Region$$Table$$Limit         0x1c3c          --   Gb  - Linker created -
+Relay_Get                     0xed1   0x16  Code  Gb  relay.o [4]
+Relay_Init                    0xe6d   0x28  Code  Gb  relay.o [4]
+Relay_Set                     0xe95   0x3c  Code  Gb  relay.o [4]
+ResetISR                     0x1cdd    0x8  Code  Gb  startup_ewarm.o [5]
+SendKeyValue                  0xbbb   0x20  Code  Lc  app.o [2]
+SendPage                      0x939   0x7c  Code  Lc  oled.o [4]
+ShowState                    0x190d   0x36  Code  Lc  status_led.o [4]
+StartCommand                 0x1127   0x1c  Code  Lc  i2c1.o [3]
+StartsWith                   0x132d   0x1e  Code  Lc  protocol.o [2]
+StatusLed_Init               0x1943   0x3e  Code  Gb  status_led.o [4]
+StatusLed_IsConnected        0x19e7    0x6  Code  Gb  status_led.o [4]
+StatusLed_Update             0x1981   0x66  Code  Gb  status_led.o [4]
+SysTick_Init                  0x8c5   0x1c  Code  Gb  systick.o [3]
+SysTick_SecondElapsed         0x90d   0x16  Code  Gb  systick.o [3]
+SystickHandler                0x8e1   0x26  Code  Gb  systick.o [3]
+UART1_Handler                0x16f5   0x46  Code  Gb  uart1.o [3]
+UART1_Init                   0x1651   0xa4  Code  Gb  uart1.o [3]
+UART1_IsDataAvailable        0x1763   0x18  Code  Gb  uart1.o [3]
+UART1_ReadChar               0x177b   0x22  Code  Gb  uart1.o [3]
+UART1_SendChar               0x173b   0x12  Code  Gb  uart1.o [3]
+UART1_SendString             0x174d   0x16  Code  Gb  uart1.o [3]
+UpdateAlarm                   0xc4b   0x42  Code  Lc  app.o [2]
+WaitNotBusy                  0x110d   0x1a  Code  Lc  i2c1.o [3]
+__cmain                      0x1c3d         Code  Gb  cmain.o [8]
+__exit                       0x1c71   0x14  Code  Gb  exit.o [9]
+__iar_data_init3             0x1be1   0x28  Code  Gb  data_init.o [8]
+__iar_init_vfp               0x1c09         Code  Gb  fpinit_M.o [7]
+__iar_program_start          0x1ca1         Code  Gb  cstartup_M.o [8]
+__iar_zero_init3             0x1ba7   0x38  Code  Gb  zero_init3.o [8]
+__low_level_init             0x1c5b    0x4  Code  Gb  low_level_init.o [6]
+__vector_table                  0x0  0x1f4  Data  Gb  startup_ewarm.o [5]
+_call_main                   0x1c49         Code  Gb  cmain.o [8]
+_exit                        0x1c65         Code  Gb  cexit.o [8]
+activeSince             0x2000'0904    0x4  Data  Lc  status_led.o [4]
+alarmOn                 0x2000'0912    0x1  Data  Lc  app.o [2]
+connected               0x2000'091e    0x1  Data  Lc  status_led.o [4]
+dark                    0x2000'091b    0x1  Data  Lc  ldr.o [4]
+door                    0x2000'0913    0x1  Data  Lc  app.o [2]
+dropping                0x2000'0915    0x1  Data  Lc  bluetooth.o [4]
+edgeSeen                0x2000'0919    0x1  Data  Lc  door.o [4]
+exit                         0x1c5f    0x4  Code  Gb  exit.o [6]
+font5x7                      0x17e4  0x128  Data  Lc  oled.o [4]
+frame                   0x2000'0000  0x400  Data  Lc  oled.o [4]
+initSequence                 0x1c84   0x1c  Data  Lc  oled.o [4]
+lastDraw                0x2000'08f8    0x4  Data  Lc  display.o [2]
+lastEdgeMs              0x2000'0900    0x4  Data  Lc  door.o [4]
+lastRetry               0x2000'08fc    0x4  Data  Lc  display.o [2]
+lastTemp                0x2000'090e    0x2  Data  Lc  app.o [2]
+lastToggle              0x2000'08f4    0x4  Data  Lc  buzzer.o [4]
+limitC                  0x2000'090c    0x2  Data  Lc  app.o [2]
+lineBuf                 0x2000'08dc   0x18  Data  Lc  display.o [2]
+lineBuffer              0x2000'08c4   0x18  Data  Lc  bluetooth.o [4]
+lineLength              0x2000'0914    0x1  Data  Lc  bluetooth.o [4]
+main                         0x1ac9   0xaa  Code  Gb  main.o [1]
+msTicks                 0x2000'0908    0x4  Data  Lc  systick.o [3]
+oledReady               0x2000'091c    0x1  Data  Lc  oled.o [4]
+pageBuf                 0x2000'0800   0x84  Data  Lc  oled.o [4]
+pageKnown               0x2000'091d    0x1  Data  Lc  oled.o [4]
+pui32Stack              0x2000'0924  0x200  Data  Lc  startup_ewarm.o [5]
+relayState              0x2000'0910    0x2  Data  Lc  relay.o [4]
+retryStarted            0x2000'0918    0x1  Data  Lc  display.o [2]
+running                 0x2000'0916    0x1  Data  Lc  buzzer.o [4]
+rxBuffer                0x2000'0884   0x40  Data  Lc  uart1.o [3]
+rxHead                  0x2000'0921    0x1  Data  Lc  uart1.o [3]
+rxTail                  0x2000'0922    0x1  Data  Lc  uart1.o [3]
+secondFlag              0x2000'0920    0x1  Data  Lc  systick.o [3]
+shadow                  0x2000'0400  0x400  Data  Lc  oled.o [4]
+sounding                0x2000'0917    0x1  Data  Lc  buzzer.o [4]
+stableState             0x2000'091a    0x1  Data  Lc  door.o [4]
+wasActive               0x2000'091f    0x1  Data  Lc  status_led.o [4]
+
+
+[1] = C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj
+[2] = C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\ Application
+[3] = C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\Drivers
+[4] = C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\HAL
+[5] = C:\Users\ahmed\Downloads\Project_fixed\Project\Debug\Obj\Startup
+[6] = dl7M_tln.a
+[7] = m7M_tls.a
+[8] = rt7M_tl.a
+[9] = shb_l.a
+
+  6'528 bytes of readonly  code memory
+  1'120 bytes of readonly  data memory
+  2'851 bytes of readwrite data memory
+
+Errors: none
+Warnings: none

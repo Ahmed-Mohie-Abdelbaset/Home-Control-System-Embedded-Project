@@ -1,0 +1,44 @@
+# ninja log v5
+42	420	8200818860000000	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HAL/ldr.xcl	394489fd1d0b0635
+72	444	8200818860000000	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/Drivers/i2c1.xcl	854d070a2c7f17fd
+64	467	8200818860000000	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/Drivers/adc.xcl	9e1379b0a8278916
+56	491	8200818860000000	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/Drivers/dio.xcl	9799a4fd6f1c9d83
+29	515	8200818860000000	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/ Application/display.xcl	914cc68199735fef
+35	541	8200818860000000	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/Drivers/systick.xcl	a3f0ee6af13f84f6
+51	565	8200818860000000	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/ Application/protocol.xcl	82e9fe48541cd0e4
+2	585	8200818860000000	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/ Application/app.xcl	a7c53103e9149712
+436	670	8200818860000000	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/Drivers/uart1.xcl	8f0cd6e3be085848
+557	722	8200818860000000	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HAL/lm35.xcl	a46546ff71fb2871
+484	747	8200818860000000	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HAL/door.xcl	11269b06a10ed92b
+535	768	8200818860000000	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HAL/oled.xcl	fd8338bce4105e84
+580	793	8200818860000000	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HAL/status_led.xcl	b42b78295bf12e84
+507	814	8200818860000000	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HAL/bluetooth.xcl	e24dedba2cc12ffc
+461	832	8200818860000000	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HAL/buzzer.xcl	5f14254c298a1bc
+601	854	8200818860000000	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HAL/relay.xcl	3c0c66d8b5380e44
+685	919	8200818868546355	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/ Application/protocol.pbi	a319649e1d6f7472
+762	934	8200818868643968	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/ Application/display.pbi	a8118e247da1f1b8
+826	947	8200818868643968	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/ Application/app.pbi	b9263d99973de348
+739	959	8200818860000000	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/main.xcl	4c6ecb1dee160f9e
+786	982	8200818860000000	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/Startup/startup_ewarm.xcl	9f7b3f53f2317b73
+848	1002	8200818869224765	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/Drivers/i2c1.pbi	3901d4ce91a43589
+870	1013	8200818869377228	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/Drivers/systick.pbi	92df7fd500fa6a06
+808	1033	8200818869716492	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/Drivers/adc.pbi	cd823dc148760eb
+974	1046	8200818869754499	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HAL/buzzer.pbi	d38e59b33ed26038
+926	1063	8200818869862315	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/Drivers/uart1.pbi	9f8739c468d91c30
+940	1075	8200818870053294	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/Drivers/dio.pbi	bc123dd241e5923e
+1007	1116	8200818870130225	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HAL/lm35.pbi	cce00b48c880f644
+1018	1127	8200818870287234	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HAL/oled.pbi	d4b22607b6aa536b
+1039	1137	8200818870446145	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HAL/relay.pbi	37851f8560a2bfe9
+953	1148	8200818870604282	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HAL/bluetooth.pbi	5c4646020397c8a9
+994	1153	8200818870604282	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HAL/door.pbi	a648ce4b76785d06
+1051	1158	8200818870604282	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HAL/ldr.pbi	d052bbbce24f071f
+1121	1184	8200818871236371	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HAL/status_led.pbi	aa3193085fedfdaf
+1143	1198	8200818871376833	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HomeAppliancesControl_part0.pbi	e891e434fa4b33c2
+1068	1206	8200818871376833	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/main.pbi	f9b3843eb979720
+1189	1211	8200818871483554	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HomeAppliancesControl_part3.pbi	b43b5dcf418dcfd0
+1082	1218	8200818871483554	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HomeAppliancesControl_part1.pbi	311d7ca55b9d059
+1162	1224	8200818871555444	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HomeAppliancesControl_part2.pbi	62f8b2577d59975b
+1132	1247	8200818871711788	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/Startup/startup_ewarm.pbi	15f6ac98c0dbb9ba
+1251	1315	8200818872539581	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HomeAppliancesControl_part4.pbi	485c2bc670147883
+1322	1419	8200818873486327	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HomeAppliancesControl.pbd	d7914245494f5cc5
+1433	2965	8200818888696099	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/BrowseInfo/HomeAppliancesControl.pbw	1ef7601248cd530e

@@ -1,0 +1,20 @@
+# ninja log v5
+23	401	8200823171264875	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Obj/ Application/display.o	b9408d59b1cd6110
+15	437	8200823171622702	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Obj/Drivers/uart1.o	d3fe78ef3b28317e
+5	460	8200823171470917	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Obj/ Application/protocol.o	6b1f8b614e2c0a04
+417	528	8200823172573916	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Obj/HAL/bluetooth.o	ca6be7dd626aaa95
+452	560	8200823172602518	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Obj/HAL/buzzer.o	898ef8237d05fdfc
+31	582	8200823172751543	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Obj/ Application/app.o	362119eef10b8c90
+475	617	8200823173114859	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Obj/HAL/ldr.o	c8393044822819b4
+40	639	8200823173045514	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Obj/Drivers/systick.o	17181aa4afe9b589
+50	660	8200823173496872	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Obj/Drivers/dio.o	4f9dd8ab5d618f5f
+59	696	8200823174108274	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Obj/Drivers/adc.o	cc48679e197fcc47
+574	751	8200823174776194	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Obj/HAL/lm35.o	d74b3bc92e37240a
+597	765	8200823174796262	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Obj/HAL/relay.o	fe1b8a783b188ae8
+542	795	8200823174994493	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Obj/HAL/door.o	39288544bcadd9ef
+652	807	8200823175072356	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Obj/HAL/status_led.o	ff9c2a5e7ff5badb
+675	818	8200823175072356	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Obj/HAL/oled.o	464d6162a05dd315
+631	827	8200823175209530	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Obj/Startup/startup_ewarm.o	f869c6405654305f
+69	837	8200823175072356	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Obj/Drivers/i2c1.o	43960994809ddc7
+715	881	8200823176012110	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Obj/main.o	8216665601277b9
+890	1207	8200823179353556	C:/Users/ahmed/Downloads/Project_fixed/Project/Debug/Exe/HomeAppliancesControl.out	14a2639ab76ba645
